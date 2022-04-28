@@ -9,7 +9,9 @@
 
 ​	`*ld*:对符号'clock_gettime@@GLIBC_2.31'的未定义引用`
 
-​	或是运行时出错。
+​	或是运行时的错误。
+
+    下图表示的这个实验要解决的问题
 
 ![image](https://user-images.githubusercontent.com/6128919/165699298-2b8a912b-06bb-4d80-b106-4894f0556b4c.png)
 
