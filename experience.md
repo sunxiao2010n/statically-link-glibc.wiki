@@ -11,7 +11,7 @@
 
 ​	或是运行时的错误。
 
-    下图表示的这个实验要解决的问题
+​	下图表示的这个实验要解决的问题
 
 ![image](https://user-images.githubusercontent.com/6128919/165699298-2b8a912b-06bb-4d80-b106-4894f0556b4c.png)
 
